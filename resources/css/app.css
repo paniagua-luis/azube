@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+[x-cloak] {
+    display: none;
+}
+
+/* Azube - Override Tailwind */
+body {
+    background: #0a0a1a !important;
+    color: white !important;
+    font-family: 'Nunito', sans-serif !important;
+}
+
+.min-h-screen {
+    min-height: unset !important;
+}
+
+.bg-gray-100 {
+    background: transparent !important;
+}
